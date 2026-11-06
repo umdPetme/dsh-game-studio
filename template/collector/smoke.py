@@ -9,6 +9,8 @@ import time
 
 from playwright.sync_api import sync_playwright
 
+import utils.transport
+import utils.session
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 
